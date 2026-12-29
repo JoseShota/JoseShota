@@ -2,7 +2,9 @@
 
 Soy economista en la Ciudad de México, con maestría y licenciatura por el CIDE. Estudio cómo decide la gente, mido si los programas funcionan y convierto datos públicos en herramientas que cualquiera puede usar.
 
-Hasta ahora eso ha sido conducir un experimento sobre por qué ocultamos nuestra opinión ante un grupo, coescribir la evaluación de un tratamiento contra la anemia con datos de 41,573 niños, preparar los datos de inversión pública de un sitio del gobierno de la Ciudad de México y crear un observatorio de la economía mexicana. He dado clases de economía en el CIDE desde 2021.
+Hasta ahora eso ha sido conducir un experimento sobre por qué ocultamos nuestra opinión ante un grupo, preparar los datos de inversión pública de un sitio del gobierno de la Ciudad de México y crear un observatorio de la economía mexicana. He dado clases de economía en el CIDE desde 2021.
+
+Como asistente de investigación, desarrollé en Stata los modelos econométricos de [*Bottom-Up Regional Identity*](https://www.mauriciofduque.com/working-papers), un artículo de Mauricio Fernández-Duque sometido a la *European Economic Review*. Estudia si la gente dona más a los estados que siente parte de su región y si migra más hacia ellos, con un experimento de campo en 330 supermercados de México, una encuesta y datos de migración.
 
 [LinkedIn](https://linkedin.com/in/jos%C3%A9-miguel-bustamante-lim%C3%B3n-486670199) · [joseshota.net](https://www.joseshota.net) (sitio personal: escritos, música y cine) · **[English version](README.md)**
 
@@ -33,7 +35,8 @@ Contribuí a construir la base de datos de la [Plataforma de Transparencia de la
 **Laboratorio Interdisciplinario de Ciencias Sociales (LICS)** · Cofundador y asistente de investigación predoctoral · 2022–2026
 
 Cofundé el laboratorio, dirigido por Mauricio Fernández-Duque, y coordiné hasta 10 asistentes de investigación, a quienes capacité en Python, Git y oTree.
-- Desarrollé en Stata los modelos (efectos fijos, SUR, LASSO) de un experimento de campo en 330 supermercados de 9 estados. Los clientes donaron 18% más en la caja cuando el dinero iba a un estado que consideran parte de su región. El [artículo](https://www.mauriciofduque.com/working-papers) está sometido a la *European Economic Review*.
+- Asistente de investigación en [*Bottom-Up Regional Identity*](https://www.mauriciofduque.com/working-papers). Desarrollé en Stata los modelos (efectos fijos, SUR, pruebas de Wald, LASSO) que comprueban si las regiones que dibuja la propia gente explican las donaciones y la migración mejor que las regiones oficiales. En el experimento de campo del artículo, en 330 supermercados de 9 estados, los clientes donaron 18% más cuando el dinero iba a un estado que consideran parte de su región.
+- Apoyé el envío de ese artículo a la revista con una revisión de literatura y tablas de resultados.
 - Programé la regresión discontinua que evaluó un tratamiento contra la anemia de la ONG Un Kilo de Ayuda, con datos de 41,573 niños.
 - Codiseñé experimentos de campo con Innovations for Poverty Action, Analytikus y una escuela de música en Oaxaca.
 
