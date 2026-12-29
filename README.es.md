@@ -4,7 +4,7 @@ Soy economista en la Ciudad de México, con maestría y licenciatura por el CIDE
 
 Hasta ahora eso ha sido conducir un experimento sobre por qué ocultamos nuestra opinión ante un grupo, coescribir la evaluación de un tratamiento contra la anemia con datos de 41,573 niños, preparar los datos de inversión pública de un sitio del gobierno de la Ciudad de México y crear un observatorio de la economía mexicana. He dado clases de economía en el CIDE desde 2021.
 
-[LinkedIn](https://linkedin.com/in/jos%C3%A9-miguel-bustamante-lim%C3%B3n-486670199) · [joseshota.net](https://www.joseshota.net) · **[English version](README.md)**
+[LinkedIn](https://linkedin.com/in/jos%C3%A9-miguel-bustamante-lim%C3%B3n-486670199) · [joseshota.net](https://www.joseshota.net) (sitio personal: escritos, música y cine) · **[English version](README.md)**
 
 ### Proyectos
 
@@ -12,6 +12,7 @@ Hasta ahora eso ha sido conducir un experimento sobre por qué ocultamos nuestra
 |---|---|---|
 | **[Observatorio económico de México](https://observatorio-economico-nine.vercel.app/)** · [código](https://github.com/JoseShota/observatorio-economico) | Datos oficiales de la economía mexicana en una página en línea, una API y un conector MCP, con pronósticos de inflación | Decido qué se mide, cómo se explica cada cifra y qué se publica. Claude escribe el código con mis indicaciones y yo apruebo cada cambio |
 | **[Ignorancia-Pluralista](https://github.com/JoseShota/Ignorancia-Pluralista)** | El experimento de laboratorio de mis dos tesis, sobre por qué ocultamos nuestra opinión ante un grupo | Lo diseñé, lo programé en Python (oTree) y lo conduje con 54 participantes |
+| **[Experimento-IP](https://github.com/JoseShota/Experimento-IP)** | Un segundo experimento de laboratorio sobre la misma pregunta: cómo cambia lo que decimos según la mezcla de opiniones del grupo | Trabajo en equipo. Escribí todas las versiones hasta agosto de 2025 y, en la actual, 64% de la segunda etapa y 43% de la primera. Lau Shang dirigió la reescritura posterior y escribió casi todo el módulo de pagos |
 | **[Plataforma de Transparencia de la CDMX](https://plataforma.transparencia.cdmx.gob.mx/inversion)** | Sitio del gobierno de la ciudad sobre las obras para el Mundial 2026 | Preparé los datos de sus 53 proyectos de inversión y contribuí a construir su base de datos |
 | **[Weaving Memories](https://weavingmemories.org/)** | Museo digital bilingüe sobre cambio climático y patrimonio indígena | Coordino el proyecto digital y soy su único desarrollador |
 

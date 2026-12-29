@@ -4,7 +4,7 @@ I am an economist in Mexico City, with an M.A. and a B.A. from CIDE. I study how
 
 So far that has meant running an experiment on why people hide their opinions from a group, co-authoring the evaluation of an anemia treatment with data on 41,573 children, preparing the public investment data behind a Mexico City government website, and creating an observatory of the Mexican economy. I have taught economics at CIDE since 2021.
 
-[LinkedIn](https://linkedin.com/in/jos%C3%A9-miguel-bustamante-lim%C3%B3n-486670199) · [joseshota.net](https://www.joseshota.net) · **[Versión en español](README.es.md)**
+[LinkedIn](https://linkedin.com/in/jos%C3%A9-miguel-bustamante-lim%C3%B3n-486670199) · [joseshota.net](https://www.joseshota.net) (personal site: writing, music and film) · **[Versión en español](README.es.md)**
 
 ### Projects
 
@@ -12,6 +12,7 @@ So far that has meant running an experiment on why people hide their opinions fr
 |---|---|---|
 | **[Observatorio económico de México](https://observatorio-economico-nine.vercel.app/)** · [code](https://github.com/JoseShota/observatorio-economico) | Official data on the Mexican economy as a live page, an API and an MCP server, with inflation forecasts | I decide what it measures, how each figure is explained and what gets published. Claude writes the code under my direction, and I approve every change |
 | **[Ignorancia-Pluralista](https://github.com/JoseShota/Ignorancia-Pluralista)** | The lab experiment behind my two theses, on why people hide their opinions from a group | I designed it, programmed it in Python (oTree) and ran it with 54 participants |
+| **[Experimento-IP](https://github.com/JoseShota/Experimento-IP)** | A second lab experiment on the same question, now on how the mix of opinions in a group changes what people say | Team project. I wrote every version up to August 2025 and, in the current one, 64% of Stage 2 and 43% of Stage 1. Lau Shang led the later rewrite and wrote most of the payment module |
 | **[Mexico City Transparency Platform](https://plataforma.transparencia.cdmx.gob.mx/inversion)** | A city government website on public works for the 2026 World Cup | I prepared the data on its 53 investment projects and helped build its database |
 | **[Weaving Memories](https://weavingmemories.org/)** | A bilingual digital museum on climate change and Indigenous heritage | I coordinate the digital project and am its only developer |
 
