@@ -1,24 +1,22 @@
 ## José Miguel Bustamante
 
-Economista en la Ciudad de México (maestría y licenciatura, CIDE). Diseño experimentos, escribo la econometría que los evalúa y construyo pipelines de datos. He dado clases de economía en el CIDE desde 2021.
+Soy economista en la Ciudad de México, con maestría y licenciatura por el CIDE. Estudio cómo decide la gente, mido si los programas funcionan y convierto datos públicos en herramientas que cualquiera puede usar.
+
+Hasta ahora eso ha sido conducir un experimento sobre por qué ocultamos nuestra opinión ante un grupo, coescribir la evaluación de un tratamiento contra la anemia con datos de 41,573 niños, preparar los datos de inversión pública de un sitio del gobierno de la Ciudad de México y crear un observatorio de la economía mexicana. He dado clases de economía en el CIDE desde 2021.
 
 [LinkedIn](https://linkedin.com/in/jos%C3%A9-miguel-bustamante-lim%C3%B3n-486670199) · [joseshota.net](https://www.joseshota.net) · **[English version](README.md)**
 
-### Por dónde empezar
+### Proyectos
 
-| Si te interesa | Mira |
-|---|---|
-| Estadística oficial y pronósticos | [observatorio-economico](https://github.com/JoseShota/observatorio-economico): la economía de México en una página en línea, una API y un conector MCP |
-| Experimentos y comportamiento | [Ignorancia-Pluralista](https://github.com/JoseShota/Ignorancia-Pluralista): el experimento detrás de mis tesis, con 54 participantes. [Experimento-IP](https://github.com/JoseShota/Experimento-IP): un diseño en dos etapas sobre la misma pregunta, hecho con colaboradores |
-| Ingeniería de datos en gobierno | [Plataforma de Transparencia de la CDMX](https://plataforma.transparencia.cdmx.gob.mx/inversion): los datos de inversión pública que preparé |
-| Econometría y evaluación de impacto | [Mi trabajo en el LICS](#experiencia): 330 supermercados, 41,573 niños |
-| Docencia | [pandas-at-work](https://github.com/JoseShota/pandas-at-work): material de clase sobre uniones y archivos de datos en pandas |
+| Proyecto | Qué es | Mi parte |
+|---|---|---|
+| **[Observatorio económico de México](https://observatorio-economico-nine.vercel.app/)** · [código](https://github.com/JoseShota/observatorio-economico) | Datos oficiales de la economía mexicana en una página en línea, una API y un conector MCP, con pronósticos de inflación | Decido qué se mide, cómo se explica cada cifra y qué se publica. Claude escribe el código con mis indicaciones y yo apruebo cada cambio |
+| **[Ignorancia-Pluralista](https://github.com/JoseShota/Ignorancia-Pluralista)** | El experimento de laboratorio de mis dos tesis, sobre por qué ocultamos nuestra opinión ante un grupo | Lo diseñé, lo programé en Python (oTree) y lo conduje con 54 participantes |
+| **[Plataforma de Transparencia de la CDMX](https://plataforma.transparencia.cdmx.gob.mx/inversion)** | Sitio del gobierno de la ciudad sobre las obras para el Mundial 2026 | Preparé los datos de sus 53 proyectos de inversión y contribuí a construir su base de datos |
+| **[Weaving Memories](https://weavingmemories.org/)** | Museo digital bilingüe sobre cambio climático y patrimonio indígena | Coordino el proyecto digital y soy su único desarrollador |
 
-### Proyecto destacado
+### Más sobre el Observatorio
 
-**[Observatorio económico de México](https://observatorio-economico-nine.vercel.app/)** · Proyecto personal, hecho con Claude · 2026– · [código](https://github.com/JoseShota/observatorio-economico)
-
-Yo decido qué se mide, cómo se explica cada cifra y qué se publica. Claude escribe el código con mis indicaciones y yo apruebo cada cambio.
 - **Datos oficiales:** más de 70 series del INEGI, el Banco de México y otros organismos. La informalidad y los deciles de ingreso se calculan con microdatos (ENOE, ENIGH) y se comprueban contra lo que publica el INEGI.
 - **Pronósticos:** inflación con rangos de 50 y 80%, que se guardan antes de que salga el dato y se califican después. El primero, el de diciembre de 2026, se guardó el 28 de diciembre.
 - **Historial reconstruido:** en 263 meses, el promedio de los modelos se equivoca 15% menos que una regla simple al inicio del mes. Cuando ya se conoce la primera quincena, empata con la encuesta de especialistas del Banco de México. [Resultados](https://github.com/JoseShota/observatorio-economico/blob/main/pronosticos/README.md) y [reglas](https://github.com/JoseShota/observatorio-economico/blob/main/lab/README.md).

@@ -1,24 +1,22 @@
 ## José Miguel Bustamante
 
-Economist in Mexico City (M.A. and B.A., CIDE). I design experiments, write the econometrics that evaluates them and build data pipelines. I have taught economics at CIDE since 2021.
+I am an economist in Mexico City, with an M.A. and a B.A. from CIDE. I study how people make decisions, measure whether programs work, and turn public data into tools anyone can use.
+
+So far that has meant running an experiment on why people hide their opinions from a group, co-authoring the evaluation of an anemia treatment with data on 41,573 children, preparing the public investment data behind a Mexico City government website, and creating an observatory of the Mexican economy. I have taught economics at CIDE since 2021.
 
 [LinkedIn](https://linkedin.com/in/jos%C3%A9-miguel-bustamante-lim%C3%B3n-486670199) · [joseshota.net](https://www.joseshota.net) · **[Versión en español](README.es.md)**
 
-### Where to start
+### Projects
 
-| If you are interested in | See |
-|---|---|
-| Official statistics and forecasting | [observatorio-economico](https://github.com/JoseShota/observatorio-economico): the Mexican economy as a live page, an API and an MCP server |
-| Experiments and behavior | [Ignorancia-Pluralista](https://github.com/JoseShota/Ignorancia-Pluralista): the experiment behind my theses, run with 54 participants. [Experimento-IP](https://github.com/JoseShota/Experimento-IP): a two-stage design on the same question, built with collaborators |
-| Data engineering for government | [Mexico City Transparency Platform](https://plataforma.transparencia.cdmx.gob.mx/inversion): the public investment data I prepared |
-| Econometrics and impact evaluation | [My work at LICS](#work): 330 supermarkets, 41,573 children |
-| Teaching | [pandas-at-work](https://github.com/JoseShota/pandas-at-work): class materials on joins and data files in pandas |
+| Project | What it is | My part |
+|---|---|---|
+| **[Observatorio económico de México](https://observatorio-economico-nine.vercel.app/)** · [code](https://github.com/JoseShota/observatorio-economico) | Official data on the Mexican economy as a live page, an API and an MCP server, with inflation forecasts | I decide what it measures, how each figure is explained and what gets published. Claude writes the code under my direction, and I approve every change |
+| **[Ignorancia-Pluralista](https://github.com/JoseShota/Ignorancia-Pluralista)** | The lab experiment behind my two theses, on why people hide their opinions from a group | I designed it, programmed it in Python (oTree) and ran it with 54 participants |
+| **[Mexico City Transparency Platform](https://plataforma.transparencia.cdmx.gob.mx/inversion)** | A city government website on public works for the 2026 World Cup | I prepared the data on its 53 investment projects and helped build its database |
+| **[Weaving Memories](https://weavingmemories.org/)** | A bilingual digital museum on climate change and Indigenous heritage | I coordinate the digital project and am its only developer |
 
-### Featured project
+### More on the Observatorio
 
-**[Observatorio económico de México](https://observatorio-economico-nine.vercel.app/)** · Personal project, built with Claude · 2026– · [code](https://github.com/JoseShota/observatorio-economico)
-
-I decide what it measures, how each figure is explained and what gets published. Claude writes the code under my direction, and I approve every change.
 - **Official data:** more than 70 series from INEGI, Banco de México and other agencies. Informality and income deciles are computed from survey microdata (ENOE, ENIGH) and tested against INEGI's published figures.
 - **Forecasts:** inflation forecasts with 50% and 80% ranges, sealed before each data release and scored afterwards. The first one, for December 2026, was sealed on December 28.
 - **Backtest:** over 263 months, the average of the models has a 15% smaller error than a simple rule at the start of the month. Once the first half of the month is known, it ties with Banco de México's survey of analysts. [Results](https://github.com/JoseShota/observatorio-economico/blob/main/pronosticos/README.md) and [rules](https://github.com/JoseShota/observatorio-economico/blob/main/lab/README.md).
