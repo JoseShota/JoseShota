@@ -2,7 +2,7 @@
 
 Soy economista en la Ciudad de México, con maestría y licenciatura por el CIDE. Estudio cómo decide la gente, mido si los programas funcionan y convierto datos públicos en herramientas que cualquiera puede usar.
 
-Hasta ahora eso ha sido conducir un experimento sobre por qué ocultamos nuestra opinión ante un grupo, preparar los datos de inversión pública de un sitio del gobierno de la Ciudad de México y crear un observatorio de la economía mexicana. He dado clases de economía en el CIDE desde 2021.
+Hasta ahora eso ha sido conducir un experimento sobre por qué ocultamos nuestra opinión ante un grupo, preparar los datos de inversión pública de un sitio del gobierno de la Ciudad de México y crear un observatorio de la economía mexicana. He dado clases de economía en el CIDE como laboratorista desde 2021 y como profesor titular desde agosto 2026.
 
 Como asistente de investigación, desarrollé en Stata los modelos econométricos de [*Bottom-Up Regional Identity*](https://www.mauriciofduque.com/working-papers), un artículo de Mauricio Fernández-Duque sometido a la *European Economic Review*. Estudia si la gente dona más a los estados que siente parte de su región y si migra más hacia ellos, con un experimento de campo en 330 supermercados de México, una encuesta y datos de migración.
 
