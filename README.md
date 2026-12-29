@@ -2,7 +2,7 @@
 
 I am an economist in Mexico City, with an M.A. and a B.A. from CIDE. I study how people make decisions, measure whether programs work, and turn public data into tools anyone can use.
 
-So far that has meant running an experiment on why people hide their opinions from a group, preparing the public investment data behind a Mexico City government website, and creating an observatory of the Mexican economy. I have taught economics at CIDE since 2021.
+So far that has meant running an experiment on why people hide their opinions from a group, preparing the public investment data behind a Mexico City government website, and creating an observatory of the Mexican economy. I have taught economics at CIDE as a lab instructor since 2021 and as lecturer since august 2026.
 
 As a research assistant, I built the econometric models in Stata for [*Bottom-Up Regional Identity*](https://www.mauriciofduque.com/working-papers), a paper by Mauricio Fernández-Duque submitted to the *European Economic Review*. It studies whether people donate more to the states they see as part of their own region, and whether they move more to them, with a field experiment in 330 Mexican supermarkets, a survey and migration data.
 
